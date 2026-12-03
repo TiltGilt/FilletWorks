@@ -1,7 +1,7 @@
 # Prompt photo to Three.js
 
-This miner opens each prompt with drafts that each look at the photo from a different angle of attention, renders
-them against the photo, reworks the strongest over several rounds and returns one module within the per-prompt limits.
+This miner opens each prompt with drafts that each focus on a different aspect of the photo, checks their renders,
+keeps long thin objects at the slant shown and reworks the strongest with a photo-matching checklist within the budget.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
